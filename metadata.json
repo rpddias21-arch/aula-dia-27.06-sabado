@@ -1,0 +1,6 @@
+{
+  "name": "Auditoria e Análise Contábil",
+  "description": "Ferramenta executiva para auditoria e análise de demonstrações contábeis (DRE) com gráficos e relatórios dinâmicos via inteligência artificial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
